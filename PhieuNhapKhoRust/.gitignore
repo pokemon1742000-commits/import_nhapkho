@@ -1,0 +1,5 @@
+/target/
+/.cargo-home/
+/.cargo/config.toml
+/src/bin/validate.rs
+/validation_output.xlsx

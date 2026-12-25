@@ -1,0 +1,25 @@
+PHIẾU NHẬP KHO — HƯỚNG DẪN CÀI ĐẶT TRÊN WINDOWS 10/11
+
+1. Chạy trực tiếp file Phieu_nhap_kho_setup.exe. Không cần giải nén ZIP và không cần nhấn nút Install.
+2. Nếu Windows chặn file khi chạy từ thư mục Downloads, hãy sao chép file sang một thư mục khác (ví dụ Documents) rồi chạy lại.
+3. Ứng dụng được cài cho người dùng hiện tại vào:
+   %LOCALAPPDATA%\PhieuNhapKho
+4. Không cần cài Rust trên máy đích. Shortcut được tạo trên Desktop và trong Start Menu.
+
+SỬ DỤNG
+- File mẫu Thamkhao.xlsx được đặt cạnh file Phieu_nhap_kho.exe.
+- File xem trước Excel được lưu trong thư mục previews cùng thư mục cài đặt.
+
+GỠ CÀI ĐẶT
+Chọn Gỡ cài đặt Phieu Nhap Kho trong Start Menu hoặc dùng:
+Windows Settings > Apps > Installed apps > Phieu Nhap Kho > Uninstall.
+Thư mục previews được giữ lại để tránh mất dữ liệu.
+
+CÀI LẠI BẢN MỚI
+Đóng ứng dụng, chạy lại Phieu_nhap_kho_setup.exe, rồi nhấn Install.
+File mẫu hiện có trên máy sẽ được giữ nguyên.
+
+LƯU Ý
+Ứng dụng cần Windows x64 và hỗ trợ OpenGL.
+Bộ cài chưa ký số nên Windows có thể hiển thị cảnh báo SmartScreen.
+Chỉ tiếp tục nếu bạn nhận file trực tiếp từ nguồn tin cậy.

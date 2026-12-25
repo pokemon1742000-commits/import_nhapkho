@@ -1,0 +1,12 @@
+[package]
+name = "phieu_nhap_kho"
+version = "0.1.0"
+edition = "2021"
+description = "Ứng dụng desktop nhập mã dự án vào phiếu yêu cầu nhập kho"
+
+[dependencies]
+calamine = "0.40"
+eframe = { version = "0.31.1", default-features = false, features = ["glow", "default_fonts"] }
+image = { version = "0.25", default-features = false, features = ["png"] }
+rfd = "0.15.4"
+umya-spreadsheet = "2.3.3"
